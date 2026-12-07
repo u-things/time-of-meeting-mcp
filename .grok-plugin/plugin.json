@@ -1,6 +1,6 @@
 {
   "name": "time-of-meeting",
-  "version": "1.0.0",
+  "version": "0.5.3",
   "description": "Fair meeting times across time zones. Separate business-day and bank-day calculations.",
   "author": {
     "name": "U-Things",

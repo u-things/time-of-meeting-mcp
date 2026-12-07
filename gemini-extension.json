@@ -1,6 +1,6 @@
 {
   "name": "time-of-meeting-mcp",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Fair meeting times across time zones. Separate business-day and bank-day calculations.",
   "mcpServers": {
     "time-of-meeting": {
